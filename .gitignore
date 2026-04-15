@@ -1,0 +1,17 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Godot-generated translations
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.crash
+
+# Godot-TS / Node
+node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db
